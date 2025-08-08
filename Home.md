@@ -26,6 +26,7 @@ Removed hotkeys: Maya registers unassigned default keys including when the key i
 ***
 
 Hotkey file columns can be reordered via dragging the file name over the left/right arrows or referencing the index and clicking on the buttons:
+
 ![HKP_02_SetOrder](https://github.com/user-attachments/assets/3c5452fc-fc67-4c69-a400-15073919ac7b)
 
 ***
