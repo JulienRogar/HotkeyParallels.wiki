@@ -32,7 +32,7 @@ Hotkey file columns can be reordered via dragging the file name over the left/ri
 ***
 
 Four themes are accessible for comfort of use: Very dark, dark, gray, light
-<img width="960" height="585" alt="HKP_Themes_small" src="https://github.com/user-attachments/assets/7cd2822a-cdea-4411-a889-4cb2bbd5e78c" />
+<img width="960" height="585" alt="Window themes preview" src="https://github.com/user-attachments/assets/7cd2822a-cdea-4411-a889-4cb2bbd5e78c" />
 
 ## Issues
 ⚠️ If an error occured for some reason during a file import, the progress window will be stuck loading. But there can only be one window of the kind on Maya so it needs to be properly closed via the second top right button of Hotkey Parallels window and 'Force stop'
