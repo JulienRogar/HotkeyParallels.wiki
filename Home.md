@@ -5,7 +5,7 @@ Welcome in the wiki!
 ## Basics
 The top bar of icons contains every actions possibles, the scroll area contains the columns of actions and hotkey details for each imported file and the bottom bar uses Maya's help line to display description of UI element hovered by the cursor.
 
-<img width="960" height="585" alt="In-use window example" src="https://github.com/user-attachments/assets/f6c3b020-d6bd-41bf-ae35-430d6407d347" />
+<img width="960" height="585" alt="HKP_Example_Small" src="https://github.com/user-attachments/assets/1bb54c7d-613a-4a1f-8239-6defb559b23f" />
 
 ***
 
@@ -27,12 +27,12 @@ Removed hotkeys: Maya registers unassigned default keys including when the key i
 
 Hotkey file columns can be reordered via dragging the file name over the left/right arrows or referencing the index and clicking on the buttons:
 
-![HKP_02_SetOrder](https://github.com/user-attachments/assets/3c5452fc-fc67-4c69-a400-15073919ac7b)
+![HKP_02_SetOrder](https://github.com/user-attachments/assets/3d276403-3076-4bc3-9735-c916dff75c08)
 
 ***
 
 Four themes are accessible for comfort of use: Very dark, dark, gray, light
-<img width="1280" height="780" alt="Window themes preview" src="https://github.com/user-attachments/assets/8b137776-ba89-4ff8-9baf-1d5805aa14f6" />
+<img width="1280" height="780" alt="HKP_Themes_small" src="https://github.com/user-attachments/assets/90e7a448-9edb-42d8-9d13-90fc6e2567d4" />
 
 ## Issues
 ⚠️ If an error occured for some reason during a file import, the progress window will be stuck loading. But there can only be one window of the kind on Maya so it needs to be properly closed via the second top right button of Hotkey Parallels window and 'Force stop'
