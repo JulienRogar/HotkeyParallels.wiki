@@ -1,5 +1,5 @@
 # 1.0.1
-(2025/08/13)\
+(2025/08/13)
 ### Changes:
 * UI partially reworked to allow window dynamic resizing (movable borders) !!\
 -It should be as big as you want and minimum size as with one file with one action.\
@@ -24,6 +24,7 @@ Notes:\
 1.0.1b:
 -Removed unused variable and updated version on window's title
 
-## 1.0.0
+# 1.0.0
 (2025/08/09)\
+\
 -Release!
