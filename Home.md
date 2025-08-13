@@ -29,6 +29,8 @@ Hotkey file columns can be reordered via dragging the file name over the left/ri
 
 ![HKP_02_SetOrder](https://github.com/user-attachments/assets/3d276403-3076-4bc3-9735-c916dff75c08)
 
+The small lock toggle on top right of the file index field allows to keep track of a file's index when it gets moved.
+
 ***
 
 Four themes are accessible for comfort of use: Very dark, dark, gray, light
