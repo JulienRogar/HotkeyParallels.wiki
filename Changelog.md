@@ -19,7 +19,7 @@
 ### Fixes:
 * Setting a theme will now update the file index field's max value to match current number of files.
 
-Note:
+Notes:\
 1.0.1b:
 -Removed unused variable and updated version on window's title
 
