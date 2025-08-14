@@ -46,7 +46,7 @@ The small lock toggle on top right of the file index field allows to keep track 
 ***
 
 ### Interface themes
-Four themes are accessible for comfort of use: Very dark, dark, gray and light.
+Four themes are accessible for comfort of use: Very dark, dark, gray and light. You can set the theme via the top right gear button.
 
 <img width="960" height="585" alt="Window themes preview" src="https://github.com/user-attachments/assets/7cd2822a-cdea-4411-a889-4cb2bbd5e78c" />
 
