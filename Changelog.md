@@ -21,8 +21,10 @@
 * Setting a theme will now update the file index field's max value to match current number of files.
 
 Notes:\
-1.0.1b:
--Removed unused variable and updated version on window's title
+1.0.1b:\
+-Removed unused variable and updated version on window's title\
+1.0.1c:\
+-Added file column index in the info when hovering a file name text
 
 # 1.0.0
 (2025/08/09)\
