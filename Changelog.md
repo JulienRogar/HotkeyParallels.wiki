@@ -22,9 +22,9 @@
 
 ### Notes:
 1.0.1b:\
--Removed unused variable and updated version on window's title\
+-Removed unused variable and updated version on window's title.\
 1.0.1c:\
--Added file column index in the info when hovering a file name text
+-Added info when hovering a file name text, including the file name and the column index.
 
 # 1.0.0
 (2025/08/09)\
