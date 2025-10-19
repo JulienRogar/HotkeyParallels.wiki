@@ -6,7 +6,7 @@ Welcome in the wiki!
 ### Interface
 The top bar of icons contains every actions possible. The scroll area contains the columns of actions, each imported file with their details for hotkeys on each action row. And the bottom bar uses Maya's help line to display custom descriptions of UI elements hovered by the cursor.
 
-<img width="960" height="585" alt="In-use window example" src="https://github.com/user-attachments/assets/1bb54c7d-613a-4a1f-8239-6defb559b23f" />
+<img width="960" height="585" alt="In-use window example" src="https://github.com/user-attachments/assets/c7e7b14d-5eda-40f2-a9f5-6821446c76e3" />
 
 ***
 
