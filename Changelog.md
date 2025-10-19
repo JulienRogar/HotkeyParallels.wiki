@@ -1,3 +1,16 @@
+# 1.0.2
+(2025/10/20)
+### Change:
+* Add of the `Highlight reference file column` and it's toggle!\
+-A way to make the reference file column slightly more visible. Useful on those spooky darker days.
+
+### Small change:
+* Separator lines between keys will now center exactly by four pixels, small change indeed.\
+-They were supposed to make the readability better but I'm not sure anymore it's the case.
+
+### Fix:
+* Values and UI toggle state of the `Hide removed keys` button won't reset anymore when switching of theme.
+
 # 1.0.1
 (2025/08/13)
 ### Changes:
@@ -17,7 +30,7 @@
 * More consistant backgroundColor/parent code order for multiple controls.
 * Small optimization for file count checks.
 
-### Fixes:
+### Fix:
 * Setting a theme will now update the file index field's max value to match current number of files.
 
 ### Notes:
