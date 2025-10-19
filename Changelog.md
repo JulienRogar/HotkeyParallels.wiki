@@ -9,7 +9,7 @@
 -They were supposed to make the readability better but I'm not sure anymore it's the case.
 
 ### Fix:
-* Values and UI toggle state of the `Hide removed keys` button won't reset anymore when switching of theme.
+* Value and UI toggle state of the `Hide removed keys` button won't reset anymore when switching of theme.
 
 # 1.0.1
 (2025/08/13)
