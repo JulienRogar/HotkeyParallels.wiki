@@ -24,7 +24,7 @@
 * Setting a theme should keep the value of the file index field and it's lock toggle's state.
 
 ### Small changes:
-* Removal of os module import left my mistake.
+* Removal of os module import left by mistake.
 * Window settings for progress window now uses action column's background color on non-Dark themes to be more visible.
 * Removal of small unused code.
 * More consistant backgroundColor/parent code order for multiple controls.
